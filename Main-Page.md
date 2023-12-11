@@ -9,7 +9,5 @@ heterogeneity of LA over spatial scale. At the same time, FLApy can also be used
 the Light Availability Heterogeneity (LAH) of forest, and calculate a series of indicators to
 describe the 3D LAH of forest at different spatial scales.
 
-## Installation
-`
-pip install flapy
-`
+## How to cite
+If you use 
